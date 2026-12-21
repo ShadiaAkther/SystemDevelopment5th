@@ -164,6 +164,7 @@ class TestDivision:
         # Assert
         assert result == expected
 
+
 class TestExceptions:
     """Tests for exception handling."""
 
@@ -256,9 +257,7 @@ class TestMutation:
         with pytest.raises(InvalidInputException) as exc_info:
             calc.add(1000001, 1)
 
-        assert str(exc_info.value) == (
-            "Input value is outside the acceptable range."
-        )
+        assert str(exc_info.value) == ("Input value is outside the acceptable range.")
 
     def test_division_error_message(self):
         calc = Calculator()
