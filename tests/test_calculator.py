@@ -8,7 +8,10 @@ from calculator.calculator import Calculator, InvalidInputException
 
 class TestAddition:
     """Tests for the add method."""
-
+    git
+    push
+    origin
+    master
     def test_add_positive_numbers(self):
         """Test adding two positive numbers."""
         # Arrange
